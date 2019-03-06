@@ -46,7 +46,7 @@ sudo pip install virtualenv
 ```
 
 ##### Run the app on your local computer
-[参照](#pip-installでエラーが出た場合(macOSの場合))
+[参照](#pip-installでエラーが出た場合macosの場合)
 ```
 cd zaptv
 virtualenv env
