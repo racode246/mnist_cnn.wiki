@@ -105,7 +105,7 @@ git push origin release
 git push origin master
 ```
 
-## pip installでエラーが出た場合(macOSの場合)
+## pip-installでエラーが出た場合(macOSの場合)
 
 macOS(ver 10.14.*)を使用している場合、デフォルトでインストールされているpythonだとインストールに失敗する場合がある。
 pyenvをbrewでインストールしてpythonの2.7系をインストールすると解決した。
