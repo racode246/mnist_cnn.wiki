@@ -55,7 +55,7 @@ pip install -r requirements.txt   # ここでエラーが出た場合[参照](#p
 python manage.py migrate
 python manage.py runserver
 ```
-pip-installでエラーが出た場合[参照](#pip-installでエラーが出た場合macosの場合)
+[pip installでエラーが出た場合](#pip-installでエラーが出た場合macosの場合)
 
 For ssl
 
